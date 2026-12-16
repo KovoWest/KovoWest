@@ -1,4 +1,4 @@
-# Noxx_Break
+# Noxx_Break (서영웅)
 
 <div align="center">
 
