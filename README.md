@@ -72,7 +72,7 @@
 
 [View Repository](https://github.com/KovoWest/CodeAxis)
 
-### FitLog (전공 프로젝트)
+### FitLog (전공과목 프로젝트)
 
 > 운동 기록 및 루틴 관리 애플리케이션
 
@@ -83,7 +83,7 @@
 
 [View Repository](https://github.com/KovoWest/FitLog)
 
-### UNSEEN (전공 프로젝트)
+### UNSEEN (전공과목 프로젝트)
 
 > Java 기반 3D 미로 탈출 게임
 
