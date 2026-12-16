@@ -18,10 +18,10 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 Dongyang Mirae University
+- 🎓 동양미래대학교 웹응용소프트웨어공학과 2학년 재학 중 (전문학사 과정)
 - 💻 Web, Server & IT Technology
 - 🚀 개인 및 팀 프로젝트 개발 경험
-- 📚 꾸준한 학습과 실무 역량 향상
+- 📚 꾸준한 학습과 실무 역량 향상 중
 - 🏃 Discipline, Consistency, Responsibility
 
 ---
