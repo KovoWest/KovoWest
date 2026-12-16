@@ -83,15 +83,17 @@
 
 [View Repository](https://github.com/KovoWest/FitLog)
 
-### FitLog (전공 프로젝트)
+### UNSEEN (전공 프로젝트)
 
-> 운동 기록 및 루틴 관리 애플리케이션
+> Java 기반 3D 미로 탈출 게임
 
-- Android 기반 팀 프로젝트
-- SQLite 데이터베이스 활용
-- 운동 루틴 및 기록 관리
-- 휴식 타이머 및 일정 관리
+- Java 17 및 JavaFX 기반 게임 개발
+- 3D 미로 환경 및 캐릭터 선택 기능 구현
+- 적과 장애물을 회피하는 게임 시스템 구현
+- 열쇠 획득 및 출구 탐색 기능 구현
+- 단계별 레벨 진행 시스템 구현
 
+[View Repository](https://github.com/KovoWest/UNSEEN)
 ---
 
 ## 🏆 주요 경력 & 대외활동
