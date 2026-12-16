@@ -83,6 +83,14 @@
 
 [View Repository](https://github.com/KovoWest/FitLog)
 
+### FitLog (전공 프로젝트)
+
+> 운동 기록 및 루틴 관리 애플리케이션
+
+- Android 기반 팀 프로젝트
+- SQLite 데이터베이스 활용
+- 운동 루틴 및 기록 관리
+- 휴식 타이머 및 일정 관리
 
 ---
 
